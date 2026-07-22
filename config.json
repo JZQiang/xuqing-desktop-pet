@@ -1,0 +1,24 @@
+{
+  "petName": "许青·玄耀态",
+  "windowSize": {
+    "width": 300,
+    "height": 533
+  },
+  "videoSettings": {
+    "idle": "assets/idle.webm",
+    "awake": "assets/awake.webm",
+    "sleep": "assets/sleep.webm"
+  },
+  "behavior": {
+    "sleepTimeout": 60,
+    "clickToAwake": true,
+    "doubleClickToSleep": true,
+    "loopIdle": true,
+    "loopSleep": true
+  },
+  "startup": {
+    "x": null,
+    "y": null,
+    "marginFromEdge": 20
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "xuqing-desktop-pet",
+  "version": "1.0.0",
+  "description": "许青·玄耀态 桌面宠物 — macOS 透明桌面宠物应用",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --mac"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.0.0"
+  },
+  "build": {
+    "appId": "com.xuqing.desktop-pet",
+    "productName": "许青桌宠",
+    "mac": {
+      "category": "public.app-category.entertainment",
+      "icon": "assets/icon.icns",
+      "target": ["zip"],
+      "asarUnpack": ["assets/frames/**"]
+    },
+    "files": [
+      "src/**/*",
+      "config.json",
+      "assets/icon.icns",
+      "assets/frames/**/*",
+      "assets/frames/config.json"
+    ]
+  }
+}
